@@ -1,0 +1,12 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="sendcheck-local"
+version="0.1.0"
+description="Local pre-share folder and ZIP audit"
+requires-python=">=3.10"
+dependencies=[]
+license={text="MIT"}
+[project.scripts]
+sendcheck="sendcheck.__main__:main"
